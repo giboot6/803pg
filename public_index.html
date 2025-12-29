@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nick Casa de Aposta (Protótipo)</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Nick Casa de Aposta (Protótipo)</h1>
+    <p>Suporte WhatsApp: <a href="https://wa.me/5512988590174" target="_blank">+55 12 98859-0174</a></p>
+  </header>
+
+  <main>
+    <section id="register">
+      <h2>Cadastro (ganhe R$20)</h2>
+      <label>Nome: <input id="r-name" /></label>
+      <label>CPF: <input id="r-cpf" value="08980597398" /></label>
+      <label>Senha: <input id="r-pass" type="password" /></label>
+      <button id="btn-register">Cadastrar</button>
+      <div id="register-msg"></div>
+    </section>
+
+    <section id="deposit">
+      <h2>Gerar QR para Depósito</h2>
+      <label>CPF: <input id="d-cpf" value="08980597398" /></label>
+      <label>Valor:
+        <select id="d-amount">
+          <option value="5">R$5</option>
+          <option value="30">R$30</option>
+          <option value="40">R$40</option>
+        </select>
+      </label>
+      <button id="btn-generate-qr">Gerar QR</button>
+      <div id="qr-area"></div>
+    </section>
+
+    <section id="tigrin">
+      <h2>Jogo: Tigrin (demonstração)</h2>
+      <label>CPF: <input id="g-cpf" value="08980597398" /></label>
+      <label>Aposta: <input id="g-bet" value="5" type="number" /></label>
+      <button id="btn-play">Jogar</button>
+      <div id="game-result"></div>
+    </section>
+
+    <section id="user-view">
+      <h2>Ver usuário</h2>
+      <label>CPF: <input id="u-cpf" value="08980597398" /></label>
+      <button id="btn-user">Ver saldo</button>
+      <pre id="user-info"></pre>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
